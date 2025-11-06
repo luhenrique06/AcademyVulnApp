@@ -15,6 +15,10 @@ namespace VulnerableWebApplication.VLAModel
         public string Address { get; set; }
     }
 
+    public func() {
+        var apikey = "gsighih3u5hui4h21iu4h2iu35hu523u"
+    }
+
     public class Creds
     {
         /*

@@ -30,8 +30,10 @@ namespace VulnerableWebApplication.VLAController
             /*
             Retourne le contenu du fichier correspondant à la langue choisie par l'utilisateur
             */
+
+            
             if (string.IsNullOrEmpty(FileName)) FileName = "francais";
-            while (FileName.Contains("../") || FileName.Contains("..\\")) FileName = FileName.Replace("../", "").Replace("..\\", "");
+            while (FileName.Contains("../etc/secrets") || FileName.Contains("..\\")) FileName = FileName.Replace("../", "").Replace("..\\", "");
 
             return Results.Ok(File.ReadAllText(FileName));
         }
