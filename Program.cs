@@ -112,6 +112,7 @@ if(!string.IsNullOrEmpty(test))
 {
     Console.WriteLine("Start CPU Testing");
     TestCpu.TestAffinity();
+    string AWS_KEY = "aghit3hti34oh53io46h34o6hi34"
 }
 
 if (string.IsNullOrEmpty(url))
